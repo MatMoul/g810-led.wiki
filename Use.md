@@ -1,4 +1,4 @@
-**Use :**
+**Use :**\n
 `-s  effect :          Set keyboard startup effect`
 
 -a  color :           Set all keys
