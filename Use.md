@@ -23,7 +23,7 @@ group values :          logo, indicators, fkeys, modifiers, multimedia, arrows, 
                         raw0, raw1, raw2, raw3, raw4, raw5, raw6
 
 **sample :**<br>
-g810-led -k logo ff0000<br>
-g810-led -a 00ff00<br>
-g810-led -g fkeys ff00ff<br>
-g810-led -s color<br>
+sudo g810-led -k logo ff0000<br>
+sudo g810-led -a 00ff00<br>
+sudo g810-led -g fkeys ff00ff<br>
+sudo g810-led -s color<br>
