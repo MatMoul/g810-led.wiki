@@ -1,4 +1,4 @@
-**Set your keyboard profile at boot time :**<br>
+**Set your keyboard profile at boot time :**<br><br>
 Store your profile file in /etc/g810/profile<br><br>
 `cat << EOF > /usr/lib/systemd/system/g810-led.service`<br>
 `[Unit]`<br>
