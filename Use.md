@@ -1,7 +1,7 @@
 **Use :**<br>
-`-s  effect :          Set keyboard startup effect` <br>
-`` <br>
-`-a  color :           Set all keys` <br>
+-s  effect :          Set keyboard startup effect<br>
+<br>
+-a  color :           Set all keys<br>
 -g  group, color :    Set a group of keys
 -k  key, color :      Set a key
 
