@@ -1,4 +1,5 @@
 **Set your keyboard profile at boot time :**<br>
+Store your profile file in /etc/g810/profile<br><br>
 `cat << EOF > /usr/lib/systemd/system/g810-led.service`<br>
 `[Unit]`<br>
 `Description=Set Logitech G810 Led Profile`<br><br>
