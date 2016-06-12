@@ -6,7 +6,6 @@
 `ExecStart=/bin/g810-led /etc/g810-led/profile`<br><br>
 `[Install]`<br>
 `WantedBy=multi-user.target`<br>
-`EOF`<br>
-
-systemctl start g810-led
-systemctl enable g810-led
+`EOF`<br><br>
+`systemctl start g810-led`<br>
+`systemctl enable g810-led`<br>
