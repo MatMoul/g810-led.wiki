@@ -5,5 +5,6 @@
 
 **Clone, make and install :**<br>
 `git clone https://github.com/MatMoul/g810-led.git`<br>
+`cd g810-led`<br>
 `make`<br>
 `sudo cp bin/g810-led /usr/bin`<br>
