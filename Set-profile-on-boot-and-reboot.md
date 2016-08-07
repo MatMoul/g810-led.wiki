@@ -21,5 +21,4 @@ Store your profile file in /etc/g810/reboot<br><br>
 `[Install]`<br>
 `WantedBy=multi-user.target`<br>
 `EOF`<br><br>
-`systemctl start g810-led-reboot`<br>
 `systemctl enable g810-led-reboot`<br>
