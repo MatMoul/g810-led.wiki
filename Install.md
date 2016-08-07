@@ -8,3 +8,6 @@
 `cd g810-led`<br>
 `make`<br>
 `sudo cp bin/g810-led /usr/bin`<br>
+
+**For the G410 copy the binary to g410-led :**<br>
+`sudo cp bin/g810-led /usr/bin/g410-led`<br>
