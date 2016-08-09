@@ -5,7 +5,7 @@ You can use g810-led as non root with the following udev rules...
 `ACTION=="add", SUBSYSTEMS=="usb", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c331", MODE="660", GROUP="users"`<br>
 `EOF`<br><br>
 
-**G810 :**
+**G410 :**
 `cat << EOF > /etc/udev/rules.d/g410.rules`<br>
 `ACTION=="add", SUBSYSTEMS=="usb", ATTRS{idVendor}=="046d", ATTRS{idProduct}=="c330", MODE="660", GROUP="users"`<br>
 `EOF`<br><br>
