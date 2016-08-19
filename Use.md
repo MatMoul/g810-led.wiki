@@ -22,10 +22,10 @@
 `sudo g810-led -g fkeys ff00ff`<br>
 `sudo g810-led -s color`<br>
 
-**Samples with no commit :**</br>
-`g810-led -gn modifiers ff0000 # Set color of a group with no action`</br>
-`g810-led -kn w ff0000 # Set color of a key with no action`</br>
-`g810-led -kn a ff0000 # Set color of a key with no action`</br>
-`g810-led -kn s ff0000 # Set color of a key with no action`</br>
-`g810-led -kn d ff0000 # Set color of a key with no action`</br>
-`g810-led -c # Commit all changes`</br>
+**Samples with no commit :**<br>
+`g810-led -gn modifiers ff0000 # Set color of a group with no action`<br>
+`g810-led -kn w ff0000 # Set color of a key with no action`<br>
+`g810-led -kn a ff0000 # Set color of a key with no action`<br>
+`g810-led -kn s ff0000 # Set color of a key with no action`<br>
+`g810-led -kn d ff0000 # Set color of a key with no action`<br>
+`g810-led -c # Commit all changes`<br>
