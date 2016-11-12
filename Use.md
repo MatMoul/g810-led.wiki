@@ -31,3 +31,8 @@
 `g810-led -kn s ff0000 # Set color of a key with no action`<br>
 `g810-led -kn d ff0000 # Set color of a key with no action`<br>
 `g810-led -c # Commit all changes`<br>
+
+**G610 :**<br>
+`g810-led -a 60ffff # Set color of a key`<br>
+`g810-led -k logo ffffff # Set color of a key`<br>
+`g810-led -k g fkeys aaffff # Set color of a key`<br>
