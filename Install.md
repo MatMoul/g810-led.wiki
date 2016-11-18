@@ -11,3 +11,4 @@
 
 Or you can choose your binary name :<br>
 `sudo cp bin/g810-led /usr/bin/g410-led`<br>
+`sudo cp bin/g810-led /usr/bin/g610-led`<br>
