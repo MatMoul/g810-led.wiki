@@ -33,6 +33,6 @@
 `g810-led -c # Commit all changes`<br>
 
 **G610 :**<br>
-`g810-led -a 60ffff # Set intensity of all keys`<br>
-`g810-led -k logo ffffff # Set intensity of a key`<br>
-`g810-led -g fkeys aaffff # Set intensity of a group of keys`<br>
+`g810-led -a 60 # Set intensity of all keys`<br>
+`g810-led -k logo ff # Set intensity of a key`<br>
+`g810-led -g fkeys aa # Set intensity of a group of keys`<br>
