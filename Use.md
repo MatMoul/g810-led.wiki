@@ -5,10 +5,16 @@
 `-g  group, color :    Set a group of keys`<br>
 `-k  key, color :      Set a key`
 
+`-an  color :          Set all keys without commit`<br>
+`-gn  group, color :   Set a group of keys without commit`<br>
+`-kn  key, color :     Set a key without commit`
+
+`-c :                  Commit changes`
 
 `-p  porfilefile :     Load a profile`
 
-`-h | --help :         this help message`
+`-h | --help :         this help message`<br>
+`-lk | --list-keys :   List keys in groups`
 
 `color formats :         RRGGBB (hex value for red, green and blue)`
 
