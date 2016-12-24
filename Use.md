@@ -14,7 +14,7 @@
 
 `effect values :         rainbow, color`<br>
 `key values :            abc... 123... and other`<br>
-`group values :          logo, indicators, fkeys, modifiers, multimedia, arrows, numeric, functions, keys`<br>
+`group values :          logo, indicators, fkeys, modifiers, multimedia, arrows, numeric, functions, keys, gkeys`<br>
 
 **samples :**<br>
 `g810-led -p /etc/g810/profile # Set a profile`<br>
