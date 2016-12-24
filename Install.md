@@ -1,4 +1,5 @@
 **Requirement :**
+* git
 * g++
 * make
 * libusb, libusb-1.0-0 or libusb-1.0-0-dev
