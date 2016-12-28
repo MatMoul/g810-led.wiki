@@ -1,6 +1,6 @@
 Welcome to the g810-led wiki!
 
-* [Install](https://github.com/MatMoul/g810-led/wiki/Install)
-* [Use](https://github.com/MatMoul/g810-led/wiki/Use)
-* [Set profile on boot](https://github.com/MatMoul/g810-led/wiki/Set-profile-on-boot-and-reboot)
-* [Set power on effect](https://github.com/MatMoul/g810-led/wiki/Set-power-on-effect)
+* [Install](https://github.com/MatMoul/g810-led/wiki/1:-Install)
+* [Use](https://github.com/MatMoul/g810-led/wiki/2:-Use)
+* [Set profile on boot](https://github.com/MatMoul/g810-led/wiki/3:-Set-profile-on-boot-and-reboot)
+* [Set power on effect](https://github.com/MatMoul/g810-led/wiki/4:-Set-power-on-effect)
