@@ -9,3 +9,6 @@
 `cd g810-led`<br>
 `make`<br>
 `sudo make install`<br>
+
+**Uninstall :**<br>
+`sudo make uninstall`<br>
