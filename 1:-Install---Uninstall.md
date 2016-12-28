@@ -11,7 +11,7 @@
 `sudo make install`<br>
 
 **Update :**<br>
-Same as install but your profile and reboot files are preserved.
+Same as install, but your profile and reboot files are preserved.
 
 **Uninstall :**<br>
 `sudo make uninstall`<br>
