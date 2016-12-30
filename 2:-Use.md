@@ -1,26 +1,34 @@
 **Use :**<br>
-`-s  effect :          Set keyboard startup effect`<br>
+`-s  effect :                  Set keyboard startup effect`<br>
 <br>
-`-a  color :           Set all keys`<br>
-`-g  group, color :    Set a group of keys`<br>
-`-k  key, color :      Set a key`
+`-a  color :                   Set all keys`<br>
+`-g  group, color :            Set a group of keys`<br>
+`-k  key, color :              Set a key`
 
-`-an  color :          Set all keys without commit`<br>
-`-gn  group, color :   Set a group of keys without commit`<br>
-`-kn  key, color :     Set a key without commit`
+`-an  color :                  Set all keys without commit`<br>
+`-gn  group, color :           Set a group of keys without commit`<br>
+`-kn  key, color :             Set a key without commit`
 
-`-c :                  Commit changes`
+`-c :                          Commit changes`
 
-`-p  porfilefile :     Load a profile`
+`-fx-color color :             Set static color effect`<br>
+`-fx-breathing color, speed :  Set breathing effect`<br>
+`-fx-cycle speed :             Set color cycle effect`<br>
+`-fx-hwave speed :             Set horizontal color wave effect`<br>
+`-fx-vwave speed :             Set vertical color wave effect`<br>
+`-fx-cwave speed :             Set center color wave effect`<br>
 
-`-h | --help :         this help message`<br>
-`-lk | --list-keys :   List keys in groups`
+`-p  porfilefile :             Load a profile`
 
-`color formats :         RRGGBB (hex value for red, green and blue)`
+`-h | --help :                 This help message`<br>
+`-lk | --list-keys :           List keys in groups`
 
-`effect values :         rainbow, color`<br>
-`key values :            abc... 123... and other`<br>
-`group values :          logo, indicators, fkeys, modifiers, multimedia, arrows, numeric, functions, keys, gkeys`<br>
+`color formats :                 RRGGBB (hex value for red, green and blue)`<br>
+`speed formats :                 SS (hex value for speed)`<br>
+
+`effect values :                 rainbow, color`<br>
+`key values :                    abc... 123... and other`<br>
+`group values :                  logo, indicators, fkeys, modifiers, multimedia, arrows, numeric, functions, keys, gkeys`<br>
 
 **samples :**<br>
 `g810-led -p /etc/g810/profile # Set a profile`<br>
@@ -28,6 +36,12 @@
 `g810-led -a 00ff00 # Set color of all keys`<br>
 `g810-led -g fkeys ff00ff # Set color of a group of keys`<br>
 `g810-led -s color # Set keyboard power on effect`<br>
+`g810-led -fx-color 00ff00 # Set fixed color effect`<br>
+`g810-led -fx-breathing 00ff00 10 # Set breathing effect`<br>
+`g810-led -fx-cycle 10 # Set color cycle effect`<br>
+`g810-led -fx-hwave 10 # Set horizontal wave effect`<br>
+`g810-led -fx-vwave 10 # Set vertical wave effect`<br>
+`g810-led -fx-cwave 10 # Set center wave effect`<br>
 
 **Samples with no commit :**<br>
 `g810-led -an 000000 # Set color of all key with no action`<br>
