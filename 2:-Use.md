@@ -1,3 +1,9 @@
+**Command name :**<br>
+`g810-led`<br>
+`g410-led`<br>
+`g610-led`<br>
+`g910-led`<br>
+
 **Use :**<br>
 `-s  effect :                  Set keyboard startup effect`<br>
 <br>
@@ -53,6 +59,6 @@
 `g810-led -c # Commit all changes`<br>
 
 **G610 :**<br>
-`g810-led -a 60 # Set intensity of all keys`<br>
-`g810-led -k logo ff # Set intensity of a key`<br>
-`g810-led -g fkeys aa # Set intensity of a group of keys`<br>
+`g610-led -a 60 # Set intensity of all keys`<br>
+`g610-led -k logo ff # Set intensity of a key`<br>
+`g610-led -g fkeys aa # Set intensity of a group of keys`<br>
